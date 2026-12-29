@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="344" viewBox="0 0 900 344" role="img">
-<title>GitHub activity · AWAITING FIRST SYNC</title>
+<title>GitHub activity · 2026-12-29 UTC</title>
 <defs><linearGradient id="area" x2="0" y2="1">
 <stop stop-color="#4ee2dc" stop-opacity=".38"/><stop offset="1" stop-color="#4ee2dc" stop-opacity=".03"/>
 </linearGradient></defs>
@@ -17,15 +17,17 @@ text {font-family:ui-monospace,monospace;font-weight:bold}
 <rect width="900" height="344" fill="#12142e" rx="12"/>
 <path d="M24 42H876 M24 181H876 M218 62V119 M404 62V119 M580 62V119" stroke="#373b64" stroke-width="1.5"/>
 <text x="24" y="31" text-anchor="start" fill="#fff3cf" font-size="19">GITHUB ACTIVITY</text>
-<text x="876" y="31" text-anchor="end" fill="#a8b2df" font-size="16">AWAITING FIRST SYNC</text>
+<text x="876" y="31" text-anchor="end" fill="#a8b2df" font-size="16">2026-12-29 UTC</text>
 <text x="24" y="75" text-anchor="start" fill="#bac2e6" font-size="16">CONTRIBUTIONS</text>
-<text x="24" y="116" text-anchor="start" fill="#61f6d2" font-size="34">—</text>
+<text x="24" y="116" text-anchor="start" fill="#61f6d2" font-size="34">12</text>
 <text x="240" y="75" text-anchor="start" fill="#bac2e6" font-size="16">ACTIVE DAYS</text>
-<text x="240" y="116" text-anchor="start" fill="#abaaff" font-size="34">—</text>
+<text x="240" y="116" text-anchor="start" fill="#abaaff" font-size="34">3</text>
 <text x="426" y="75" text-anchor="start" fill="#bac2e6" font-size="16">LAST 7 DAYS</text>
-<text x="426" y="116" text-anchor="start" fill="#ffb658" font-size="34">—</text>
+<text x="426" y="116" text-anchor="start" fill="#ffb658" font-size="34">11</text>
 <text x="610" y="64" text-anchor="start" fill="#bac2e6" font-size="15">12 WEEKS</text>
-<path d="M613 115H866" stroke="#64669f" stroke-dasharray="5 4"/>
+<polygon points="613,119 613,115 636,115 659,115 682,115 705,115 728,115 751,115 774,115 797,115 820,115 843,115 866,76 866,119" fill="url(#area)"/>
+<polyline points="613,115 636,115 659,115 682,115 705,115 728,115 751,115 774,115 797,115 820,115 843,115 866,76" fill="none" stroke="#61f6d2" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="866" cy="76" r="4" fill="#ffb658"/>
 <g transform="translate(24 143)"><g class="walk"><g class="face">
 <path fill="#ff913c" d="M0 9h6v12h5v-4h9V3h4v3h4v4h8V6h4V3h4v23h-5v6H10v-5H4v-4H0z"/>
 <path fill="#bc4422" d="M12 17h4v6h-4zM27 10h4v5h-4zM34 10h3v5h-3z"/>
@@ -120,7 +122,7 @@ text {font-family:ui-monospace,monospace;font-weight:bold}
 <rect x="200.83" y="271" width="13.08" height="13" rx="2" fill="#25274a"/>
 <rect x="200.83" y="287" width="13.08" height="13" rx="2" fill="#25274a"/>
 <rect x="216.91" y="191" width="13.08" height="13" rx="2" fill="#25274a"/>
-<rect x="216.91" y="207" width="13.08" height="13" rx="2" fill="#25274a"/>
+<rect x="216.91" y="207" width="13.08" height="13" rx="2" fill="#414483"/>
 <rect x="216.91" y="223" width="13.08" height="13" rx="2" fill="#25274a"/>
 <rect x="216.91" y="239" width="13.08" height="13" rx="2" fill="#25274a"/>
 <rect x="216.91" y="255" width="13.08" height="13" rx="2" fill="#25274a"/>
@@ -400,13 +402,9 @@ text {font-family:ui-monospace,monospace;font-weight:bold}
 <rect x="843.85" y="271" width="13.08" height="13" rx="2" fill="#25274a"/>
 <rect x="843.85" y="287" width="13.08" height="13" rx="2" fill="#25274a"/>
 <rect x="859.92" y="191" width="13.08" height="13" rx="2" fill="#25274a"/>
-<rect x="859.92" y="207" width="13.08" height="13" rx="2" fill="#25274a"/>
-<rect x="859.92" y="223" width="13.08" height="13" rx="2" fill="#25274a"/>
-<rect x="859.92" y="239" width="13.08" height="13" rx="2" fill="#25274a"/>
-<rect x="859.92" y="255" width="13.08" height="13" rx="2" fill="#25274a"/>
-<rect x="859.92" y="271" width="13.08" height="13" rx="2" fill="#25274a"/>
-<rect x="859.92" y="287" width="13.08" height="13" rx="2" fill="#25274a"/>
-<text x="24" y="325" text-anchor="start" fill="#bac2e6" font-size="15">GITHUB CONTRIBUTIONS</text>
+<rect x="859.92" y="207" width="13.08" height="13" rx="2" fill="#37bad4"/>
+<rect x="859.92" y="223" width="13.08" height="13" rx="2" fill="#7779dc"/>
+<text x="24" y="325" text-anchor="start" fill="#bac2e6" font-size="15">2025.12.28 – 2026.12.29</text>
 <rect x="560" y="313" width="12" height="12" rx="2" fill="#25274a"/>
 <text x="578" y="325" text-anchor="start" fill="#bac2e6" font-size="15">0</text>
 <rect x="626" y="313" width="12" height="12" rx="2" fill="#414483"/>
