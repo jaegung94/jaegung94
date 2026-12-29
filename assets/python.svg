@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="102" height="34" viewBox="0 0 102 34" role="img">
+<title>Python</title>
+<rect width="102" height="34" rx="6" fill="#202344"/>
+<path transform="translate(9 7)" fill="#ffdc79" d="M6 1h9v2h2v5H6v3H3V6h10V5H6zM14 19H5v-2H3v-5h11V9h3v5H7v1h7z"/>
+<text x="36" y="22" fill="#f3f1ff" font-family="monospace" font-size="15" font-weight="bold" textLength="54" lengthAdjust="spacingAndGlyphs">Python</text>
+</svg>

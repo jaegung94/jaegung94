@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="129" height="34" viewBox="0 0 129 34" role="img">
+<title>Terraform</title>
+<rect width="129" height="34" rx="6" fill="#202344"/>
+<path transform="translate(9 7)" fill="#b3a1ff" d="M1 2l5 3v6l-5-3zm7 4 5 3v6l-5-3zm7 3 5-3v6l-5 3zM8 14l5 3v4l-5-3z"/>
+<text x="36" y="22" fill="#f3f1ff" font-family="monospace" font-size="15" font-weight="bold" textLength="81" lengthAdjust="spacingAndGlyphs">Terraform</text>
+</svg>

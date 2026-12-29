@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75" height="34" viewBox="0 0 75 34" role="img">
+<title>AWS</title>
+<rect width="75" height="34" rx="6" fill="#202344"/>
+<path transform="translate(9 7)" fill="#ffbc60" d="M2 10h2V7h3V4h7v2h2v4h3v6H2z"/>
+<text x="36" y="22" fill="#f3f1ff" font-family="monospace" font-size="15" font-weight="bold" textLength="27" lengthAdjust="spacingAndGlyphs">AWS</text>
+</svg>
