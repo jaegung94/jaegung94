@@ -1,4 +1,4 @@
-![초승달 아래 한강과 서울의 불빛을 바라보는 고양이](seoul-dusk.png)
+![일출을 배경으로 가을 산의 바위 능선을 오르는 등산가](ridge-ascent.png)
 
 <h3 align="center">jaegung94 🐈</h3>
 
