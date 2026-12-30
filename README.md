@@ -1,4 +1,4 @@
-![일출을 배경으로 가을 산의 바위 능선을 오르는 등산가](ridge-ascent.png)
+![푸른 조명의 데이터센터 서버랙](datacenter-banner.png)
 
 <p align="center">
   <a href="https://jaegung94.github.io/"><strong>Blog ↗</strong></a> — 생각하고 좋아하는 것들
