@@ -1,4 +1,4 @@
-![푸른 조명의 데이터센터 서버랙](datacenter-banner.png)
+![밝은 데이터센터 서버랙](white-datacenter-banner.png)
 
 <p align="center">
   <a href="https://jaegung94.github.io/"><strong>Blog ↗</strong></a> — 생각하고 좋아하는 것들
