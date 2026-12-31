@@ -1,4 +1,7 @@
-![밝은 데이터센터 서버랙](white-datacenter-banner.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="datacenter-mono.png">
+  <img src="datacenter-green.png" alt="jaegung94 · 서버 랙이 늘어선 데이터센터의 94번 통로" width="100%">
+</picture>
 
 <p align="center">
   <a href="https://jaegung94.github.io/"><strong>Blog ↗</strong></a> — 생각하고 좋아하는 것들
