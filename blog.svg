@@ -1,13 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 132" width="400" height="132" role="img" aria-labelledby="title">
   <title id="title">Blog · 생각하고 좋아하는 것들</title>
   <style>
-    text { font: 600 17px 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; letter-spacing: -.45px }
+    text { font: 500 15px 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif; letter-spacing: -.3px }
     @media (max-width: 300px) {
-      text { font-size: 21px }
+      .name { transform: translate(25px, 29px) scale(.32) }
+      text { font-size: 19px; transform: translateY(4px) }
       .pages path { transform: translateX(54px) }
     }
     @media (max-width: 225px) {
-      text { font-size: 27px; letter-spacing: -1px }
+      .name { transform: translate(25px, 25px) scale(.366) }
+      text { font-size: 25px; letter-spacing: -.7px; transform: translateY(9px) }
       .pages path { transform: translateX(114px) }
     }
   </style>
@@ -26,13 +28,13 @@
     <path d="M246 168 C329 60 339 220 421 98"/>
   </g>
   <g fill="#10140e">
-    <g transform="translate(25 20) scale(.443)" fill-rule="evenodd">
+    <g class="name" transform="translate(25 33) scale(.285)" fill-rule="evenodd">
       <path d="M0 0 H47 C71 0 82 9 82 25 C82 35 77 43 67 46 C80 49 86 57 86 69 C86 88 72 98 48 98 H0 Z M27 20 V38 H45 C52 38 55 35 55 29 C55 23 51 20 44 20 Z M27 57 V78 H46 C54 78 58 74 58 67 C58 60 54 57 45 57 Z"/>
       <path d="M92 0 H118 V98 H92 Z"/>
       <path d="M163 24 C188 24 203 39 203 62 C203 85 188 100 163 100 C138 100 123 85 123 62 C123 39 138 24 163 24 Z M163 43 C154 43 149 50 149 62 C149 74 154 81 163 81 C172 81 177 74 177 62 C177 50 172 43 163 43 Z"/>
       <path d="M260 26 H285 V90 C285 116 270 126 245 126 C224 126 211 119 209 103 H234 C235 108 239 110 245 110 C254 110 259 106 259 96 V87 C255 93 248 97 238 97 C219 97 207 83 207 61 C207 39 220 24 238 24 C248 24 256 28 260 35 Z M246 44 C237 44 233 51 233 61 C233 71 237 78 246 78 C255 78 260 71 260 61 C260 51 255 44 246 44 Z"/>
     </g>
-    <text x="25" y="107">생각하고 좋아하는 것들</text>
-    <path d="M333 23 H375 V65 H368 V35 L334 69 L329 64 L363 30 H333 Z"/>
+    <text x="25" y="96">생각하고 좋아하는 것들</text>
+    <path d="M348 33 H375 V60 H370.5 V40.7 L348 63.2 L344.8 60 L367.3 37.5 H348 Z"/>
   </g>
 </svg>
