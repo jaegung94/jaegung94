@@ -4,7 +4,6 @@
 </picture>
 
 <p align="center">
-  <a href="https://jaegung94.github.io/"><strong>Blog ↗</strong></a> — 생각하고 좋아하는 것들
-  &nbsp;&nbsp; · &nbsp;&nbsp;
-  <a href="https://github.com/jaegung94/jaegung94.lab"><strong>Lab ↗</strong></a> — 인프라 실습 모음
+  <a href="https://jaegung94.github.io/"><img src="blog.svg" width="49%" alt="Blog · 생각하고 좋아하는 것들"></a>
+  <a href="https://github.com/jaegung94/jaegung94.lab"><img src="lab.svg" width="49%" alt="Lab · 인프라 실습 모음"></a>
 </p>
