@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="datacenter-mono.png">
-  <img src="datacenter-green.png" alt="jaegung94 · 서버 랙이 늘어선 데이터센터의 94번 통로" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="aisle94-mono.gif">
+  <img src="aisle94-green.gif" alt="jaegung94 · 데이터센터의 서버 랙 사이를 흐르는 초록빛" width="100%">
 </picture>
 
 <p align="center">
