@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="204" height="44" viewBox="0 0 204 44" role="img" aria-labelledby="title">
-  <title id="title">Lab · 인프라 실습 모음</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="44" viewBox="0 0 260 44" role="img" aria-labelledby="title">
+  <title id="title">Lab · 인프라 운영 방법론과 실습</title>
   <style>
     .label { fill: #1f2328 }
     .caption { fill: #545d66 }
@@ -13,7 +13,7 @@
     <path d="M77 49 C78 32 91 24 114 24 C139 24 149 33 149 52 V83 C149 90 150 95 152 98 H126 L125 91 C121 96 112 100 101 100 C84 100 74 92 74 77 C74 63 83 56 104 54 L116 52 C122 51 124 50 124 46 C124 42 121 40 114 40 C107 40 103 43 102 49 Z M124 63 C121 65 114 66 109 67 C103 68 99 71 99 76 C99 80 103 84 109 84 C118 84 124 78 124 69 Z"/>
     <path d="M156 0 H182 V35 C187 28 194 24 204 24 C223 24 236 39 236 62 C236 85 223 100 204 100 C193 100 186 96 181 89 V98 H156 Z M196 44 C187 44 182 51 182 62 C182 73 187 80 196 80 C205 80 210 73 210 62 C210 51 205 44 196 44 Z"/>
   </g>
-  <text class="caption" x="57" y="27" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" font-weight="500" font-size="13" letter-spacing="-.3">인프라 실습 모음</text>
-  <rect x="172" y="12" width="20" height="20" rx="5" fill="#a2f938"/>
-  <path d="M178 17 H187 V26 H185.2 V20.1 L178.3 27 L177 25.7 L183.9 18.8 H178 Z" fill="#10140e"/>
+  <text class="caption" x="57" y="27" font-family="Pretendard, Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif" font-weight="500" font-size="13" letter-spacing="-.3">인프라 운영 방법론과 실습</text>
+  <rect x="228" y="12" width="20" height="20" rx="5" fill="#a2f938"/>
+  <path transform="translate(56 0)" d="M178 17 H187 V26 H185.2 V20.1 L178.3 27 L177 25.7 L183.9 18.8 H178 Z" fill="#10140e"/>
 </svg>
